@@ -1,0 +1,72 @@
+{
+  "id": "5258598",
+  "name": "mdsite",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "45164911",
+      "name": "search2",
+      "font_class": "search2",
+      "unicode": "e65e",
+      "unicode_decimal": 58974
+    },
+    {
+      "icon_id": "7409516",
+      "name": "refresh",
+      "font_class": "refresh",
+      "unicode": "e69c",
+      "unicode_decimal": 59036
+    },
+    {
+      "icon_id": "12225143",
+      "name": "search",
+      "font_class": "search",
+      "unicode": "e625",
+      "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "43798101",
+      "name": "fold",
+      "font_class": "fold",
+      "unicode": "e637",
+      "unicode_decimal": 58935
+    },
+    {
+      "icon_id": "43798133",
+      "name": "unfold",
+      "font_class": "unfold",
+      "unicode": "e63a",
+      "unicode_decimal": 58938
+    },
+    {
+      "icon_id": "48972353",
+      "name": "light",
+      "font_class": "light",
+      "unicode": "ea27",
+      "unicode_decimal": 59943
+    },
+    {
+      "icon_id": "372811",
+      "name": "dot",
+      "font_class": "dot",
+      "unicode": "e6c0",
+      "unicode_decimal": 59072
+    },
+    {
+      "icon_id": "4766846",
+      "name": "folder",
+      "font_class": "folder",
+      "unicode": "e7d1",
+      "unicode_decimal": 59345
+    },
+    {
+      "icon_id": "44063535",
+      "name": "dark",
+      "font_class": "dark",
+      "unicode": "ea25",
+      "unicode_decimal": 59941
+    }
+  ]
+}

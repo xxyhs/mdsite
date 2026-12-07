@@ -1,0 +1,52 @@
+#markdown-body {
+  line-height: 1.6;
+  overflow-wrap: break-word;
+  padding: 16px;
+  max-width: 1024px;
+  min-width: 320px;
+  h1, h2 {
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid var(--border-color);
+  }
+  pre {
+    overflow-x: auto;
+    padding: 16px;
+    border-radius: 6px;
+  }
+  code {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  :not(pre)>code {
+    padding: 0.2em 0.4em;
+    border-radius: 4px;
+    background: var(--inline-code-bg);
+  }
+
+  table {
+    border-collapse: collapse;
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  th, td {
+    padding: 6px 13px;
+    border: 1px solid var(--border-color);
+  }
+
+  tr:nth-child(2n) {
+    background: var(--table-row-bg);
+  }
+
+  blockquote {
+    padding: 0 1em;
+    border-left: 4px solid var(--border-color);
+    color: var(--text-secondary);
+  }
+
+  img {
+    max-width: 100%;
+  }
+}

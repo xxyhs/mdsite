@@ -1,0 +1,255 @@
+:root {
+  --color-bg: #fff;
+  --color-bg-second: #f1f1f1;
+  --color-text: #111;
+  --color-second: #666;
+  --color-border: #4d4d4d;
+  --color-primary: #409EFF;
+  --color-scrollbar: rgba(0, 0, 0, 0.2);
+}
+
+:root.dark {
+  --color-bg: #151515;
+  --color-bg-second: #333;
+  --color-text: #fff;
+  --color-second: #999;
+  --color-border: #7d7d7d;
+  --color-scrollbar: rgba(233, 233, 233, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+:root.dark {
+  #theme-switch {
+    &:before {
+      content: "\ea25"
+    }
+  }
+}
+
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar-thumb {
+    background: transparent;
+    background-clip: padding-box;
+    border: .5px solid transparent;
+    border-radius: 999px;
+    min-height: 24px;
+  }
+}
+
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+}
+
+#app {
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: stretch;
+  overflow: hidden;
+  background: var(--color-bg-second);
+
+  >.left-nav {
+    overflow: hidden;
+    flex-shrink: 0;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 16px 16px;
+
+    .header {
+      flex-shrink: 0;
+
+      >.item {
+        height: 36px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        cursor: pointer;
+        user-select: none;
+        >i {
+          margin-right: 12px;
+        }
+        &:hover {
+          color: var(--color-primary);
+        }
+      }
+
+      .title {
+        height: 60px;
+        font-size: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        user-select: none;
+      }
+    }
+
+    .directory {
+      margin-top: 16px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      flex-grow: 1;
+      scrollbar-gutter: stable;
+      &:hover {
+        background-color: var(--color-bg-second);
+        &::-webkit-scrollbar-thumb {
+          background: rgba(0, 0, 0, 0.2);
+        }
+      }
+      li {
+        all: unset;
+        display: block;
+        cursor: pointer;
+        overflow: hidden;
+        text-decoration: none;
+        text-overflow: ellipsis;
+        word-break: break-all;
+        white-space: nowrap;
+        line-height: 28px;
+        &.dir {
+          user-select: none;
+          color: var(--color-second);
+
+          >ul {
+            display: none;
+            margin-left: 16px;
+          }
+
+          &.open {
+            >ul {
+              display: block;
+            }
+          }
+        }
+
+        &.file {
+          color: var(--color-text);
+          padding-left: 0px;
+        }
+
+        &.current {
+          color: var(--color-primary)
+        }
+      }
+    }
+    &.fold {
+      width: 60px;
+      padding: 0;
+      #nav-fold-btn {
+        i {
+          &:before {
+            content: '\e63a'
+          }
+        }
+      }
+      .header {
+        >div {
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          >span {
+            display: none;
+          }
+        }
+        >.item {
+          > i {
+            margin-right: 0;
+          }
+        }
+      }
+      .directory {
+        display: none;
+      }
+    }
+  }
+
+  >.right-content {
+    flex-grow: 1;
+    min-width: 480px;
+    position: relative;
+    background: var(--color-bg);
+    border-radius: 16px;
+    margin: 8px;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+
+    .header {
+      flex-shrink: 0;
+      height: 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    .content-container {
+      overflow: auto;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      padding: 0 16px;
+      margin-bottom: 16px;
+      scrollbar-gutter: stable;
+      &::-webkit-scrollbar-thumb {
+        background: var(--color-scrollbar);
+      }
+    }
+  }
+}
+
+.icon-btn {
+  all: unset;
+  padding: 6px 10px;
+  cursor: pointer;
+
+  +.icon-btn {
+    margin-left: 10px;
+
+    >i.iconfont {
+      &::before {
+        font-size: 18px;
+      }
+    }
+  }
+  &:hover {
+    color: var(--color-primary);
+  }
+}
+
+#theme-switch {
+  all: unset;
+  cursor: pointer;
+  font-family: "iconfont" !important;
+
+  &::before {
+    content: '\ea27';
+    font-size: 18px;
+  }
+}

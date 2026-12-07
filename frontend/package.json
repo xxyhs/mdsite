@@ -1,0 +1,24 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "build:local": "tsc && vite build --config vite.config.local.ts",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.28",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "github-markdown-css": "^5.9.0",
+    "lodash": "^4.18.1",
+    "marked": "^18.4.0",
+    "shiki": "^4.6.0"
+  }
+}

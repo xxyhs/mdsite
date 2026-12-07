@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="left-nav">
+        <div class="header">
+          <div class="title">
+            <span><strong>MDSITE</strong></span>
+            <button class="icon-btn" id="nav-fold-btn"><i class="iconfont icon-fold"></i></button>
+          </div>
+          <div class="item refresh" role="button" id="refresh-btn">
+            <i class="iconfont icon-refresh"></i>
+            <span>刷新文档</span>
+          </div>
+          <div class="item refresh" role="button" class="search" id="search-btn">
+            <i class="iconfont icon-search"></i>
+            <span>文档搜索</span>
+          </div>
+        </div>
+        <div class="directory"></div>
+      </div>
+      <div class="right-content">
+        <div class="header">
+          <strong id="path-now"></strong>
+          <button class="icon-btn" id="theme-switch"></button>
+        </div>
+        <div class="content-container">
+          <div id="markdown-body"><div>No Markdown File Open Yet!</div></div>
+        </div>
+      </div>
+    </div>
+    <div id="search-modal">
+      <div id="search-dialog">
+        <div class="search"><div class="search-input"><i class="iconfont icon-search2 icon"></i><input autocomplete="off" id="search-box" placeholder="文档搜索" /></div></div>
+        <ul class="pannel" id="search-pannel"></ul>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
