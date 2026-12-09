@@ -2,17 +2,19 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <title>MDSITE</title>
   </head>
   <body>
     <div id="app">
       <div class="left-nav">
         <div class="header">
           <div class="title">
-            <span><strong>MDSITE</strong></span>
-            <button class="icon-btn" id="nav-fold-btn"><i class="iconfont icon-fold"></i></button>
+            <span><img src="/icon.png" width="18px" height="18px" /><strong>&nbsp;MDSITE</strong></span>
+            <button class="icon-btn" id="nav-fold-btn"><i class="iconfont"></i></button>
+            <button class="icon-btn" id="nav-unfold-btn"><i class="iconfont"></i></button>
+            <button class="icon-btn iconfont icon-fold" id="hide-btn"></button>
           </div>
           <div class="item refresh" role="button" id="refresh-btn">
             <i class="iconfont icon-refresh"></i>
@@ -25,8 +27,10 @@
         </div>
         <div class="directory"></div>
       </div>
+      <div class="nav-modal"></div>
       <div class="right-content">
         <div class="header">
+          <button id="bread-btn" class="iconfont icon-btn icon-unfold"></button>
           <strong id="path-now"></strong>
           <button class="icon-btn" id="theme-switch"></button>
         </div>

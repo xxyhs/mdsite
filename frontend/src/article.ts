@@ -79,16 +79,22 @@ export default async function setupArticle(element: HTMLElement) {
     return
   }
   const pathNowDom = document.querySelector<HTMLElement>('#path-now');
-  if (pathNowDom) pathNowDom.innerText = ''
+  if (pathNowDom) {
+    pathNowDom.innerText = ''
+    pathNowDom.setAttribute('title', '')
+  }
   const resp = await fetch(`/documents/${documentPath}`, {method: 'GET'})
   if (~[304, 200].indexOf(resp.status)) {
     const mdText = await resp.text()
     element.innerHTML = await renderGitHubMarkdown(mdText)
-    if (pathNowDom) pathNowDom.innerText = documentPath
+    if (pathNowDom) {
+      pathNowDom.innerText = documentPath
+      pathNowDom.setAttribute('title', documentPath)
+    }
   } else if (resp.status === 404) {
     element.textContent = 'File Not Existed, May be deleted or removed'
   } else {
     element.textContent = 'Ops! Error Happened'
   }
-  element.scrollTo(0, 0)
+  element.parentElement?.scrollTo(0, 0)
 }

@@ -6,7 +6,8 @@
   min-width: 320px;
   h1, h2 {
     padding-bottom: 0.3em;
-    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 0.3em;
+    border-bottom: 1px solid var(--color-border);
   }
   pre {
     overflow-x: auto;
@@ -30,10 +31,13 @@
     max-width: 100%;
     overflow-x: auto;
   }
+  ul {
+    padding-left: 1.4em;
+  }
 
   th, td {
-    padding: 6px 13px;
-    border: 1px solid var(--border-color);
+    padding: 4px 4px;
+    border: 1px solid var(--color-border);
   }
 
   tr:nth-child(2n) {
@@ -42,8 +46,8 @@
 
   blockquote {
     padding: 0 1em;
-    border-left: 4px solid var(--border-color);
-    color: var(--text-secondary);
+    border-left: 4px solid var(--color-border);
+    color: var(--color-second);
   }
 
   img {
