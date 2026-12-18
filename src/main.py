@@ -1,5 +1,5 @@
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, FileResponse
 from fastapi.staticfiles import StaticFiles
 import os
 from pathlib import Path
@@ -60,7 +60,7 @@ def refresh():
         return JSONResponse(content={"success": False})
 
 
-app.mount("/", StaticFiles(directory=str(STATICS_DIR), html=True), name="statics")
+app.frontend("/", directory=STATICS_DIR)
 
 if __name__ == "__main__":
     import uvicorn
